@@ -2,8 +2,8 @@
 
 ## Equipo
 
-- Integrantes: Ariadna Guzman / Equipo G
-- Fecha: 2026-11-30
+- Integrantes: Ariadna Guzman, Olvera Cruz Itzel, Díaz de León Ávila Ambar / Equipo G
+- Fecha: 2026-11-29
 - Commit final: bdfd867
 
 ## 1. Configuración
