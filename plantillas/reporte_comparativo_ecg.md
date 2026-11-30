@@ -10,7 +10,7 @@
 
 | Parámetro | PhysioNet | BIOPAC | Vernier |
 |---|---|---|---|
-| Registro / sujeto codificado | 16265 (NSRDB) | ANVARG_ECG (MP150) | ANVARGII (Vernier) |
+| Registro / sujeto codificado | 16265 (NSRDB) | S01_ECG_BIOPAC (MP150) | S01_ECG_VERNIER (Vernier) |
 | Montaje / derivación | Canal 0: ECG1 (ECG1, ECG2) | CH1 Lead I, CH2 Lead II, CH3 Chest, CH40-43 | Derivacion II (I, II, III) |
 | Frecuencia de muestreo | 128 Hz (~7.81 ms) | 500 Hz (2 ms) | 200 Hz (5 ms) |
 | Unidades | mV | mV | mV |
@@ -88,11 +88,11 @@ Figuras representativas de cada fuente (sin datos identificables):
 - **PhysioNet (16265, ECG1, 128 Hz, 10 s):**
   ![PhysioNet 16265](../resultados/fig_physionet_16265.png)
 
-- **BIOPAC (ANVARG_ECG, Lead II, 500 Hz, 10 s):**
-  ![BIOPAC ANVARG_ECG](../resultados/fig_biopac_anvarg.png)
+- **BIOPAC (S01_ECG_BIOPAC, Lead II, 500 Hz, 10 s):**
+  ![BIOPAC S01_ECG_BIOPAC](../resultados/fig_s01_ecg_biopac.png)
 
-- **Vernier (ANVARGII, Derivacion II, 200 Hz, 5 s):**
-  ![Vernier ANVARGII](../resultados/fig_vernier_anvargii.png)
+- **Vernier (S01_ECG_VERNIER, Derivacion II, 200 Hz, 5 s):**
+  ![Vernier S01_ECG_VERNIER](../resultados/fig_s01_ecg_vernier.png)
 
 ## 6. Conclusión instrumental
 
