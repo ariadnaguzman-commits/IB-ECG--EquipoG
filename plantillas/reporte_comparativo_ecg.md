@@ -2,9 +2,9 @@
 
 ## Equipo
 
-- Integrantes:
-- Fecha:
-- Commit final:
+- Integrantes: Ariadna Guzman / Equipo G
+- Fecha: 2026-11-30
+- Commit final: bdfd867
 
 ## 1. Configuración
 
@@ -15,14 +15,14 @@
 | Frecuencia de muestreo | 128 Hz (~7.81 ms) | 500 Hz (2 ms) | 200 Hz (5 ms) |
 | Unidades | mV | mV | mV |
 | Filtros conocidos | No especificados (NSRDB) | Gain 3, Mode 1, lpn35Hz=0, hp=1 | No especificados (EKG mV) |
-| Duración analizada | 10 s | 10 s | 10 s |
+| Duración analizada | 10 s | 10 s | 5 s |
 
-## 2. Intervalos R–R
+## 2. Intervalos R–R y frecuencia cardíaca
 
 ### PhysioNet
 
 | Intervalo | RR (s) | FC (lpm) |
-|---|---:|---:|
+|---|---|---|
 | 1 | 0.6016 | 99.74 |
 | 2 | 0.6094 | 98.46 |
 | 3 | 0.6016 | 99.74 |
@@ -32,17 +32,17 @@
 ### BIOPAC
 
 | Intervalo | RR (s) | FC (lpm) |
-|---|---:|---:|
-| 1 | | |
-| 1 | 0.800 | 75.00 |
-| 2 | 0.774 | 77.52 |
-| 3 | 0.756 | 79.37 |
-| 4 | 0.748 | 80.21 |
-| 5 | 0.734 | 81.74 |
+|---|---|---|
+| 1 | 0.772 | 77.72 |
+| 2 | 0.750 | 80.00 |
+| 3 | 0.768 | 78.13 |
+| 4 | 0.752 | 79.79 |
+| 5 | 0.768 | 78.13 |
+
 ### Vernier
 
 | Intervalo | RR (s) | FC (lpm) |
-|---|---:|---:|
+|---|---|---|
 | 1 | 0.770 | 77.92 |
 | 2 | 0.760 | 78.95 |
 | 3 | 0.725 | 82.76 |
@@ -52,7 +52,7 @@
 ## 3. Resultados
 
 | Parámetro | PhysioNet | BIOPAC | Vernier |
-|---|---:|---:|---:|
+|---|---|---|---|
 | RR promedio (s) | 0.609 | 0.762 | 0.731 |
 | FC promedio (lpm) | 98.47 | 78.77 | 82.27 |
 | Amplitud de R | ~2.77 mV (ECG1) | ~0.85 mV (Lead II) | ~0.79 mV (Deriv. II) |
@@ -64,16 +64,33 @@
 ## 4. Discusión
 
 1. ¿En cuál registro fue más sencillo identificar los QRS? ¿Por qué?
+En PhysioNet (16265, ECG1) y BIOPAC (500 Hz, Lead II) la identificacion de los picos R fue especialmente clara: en PhysioNet por su alta amplitud (~2.77 mV) y estabilidad de linea basal, y en BIOPAC por su mayor resolucion temporal (500 Hz, 2 ms), aunque en Vernier (200 Hz, 5 ms) tambien se distinguieron bien los complejos QRS.
+
 2. ¿Son directamente comparables las frecuencias cardíacas de PhysioNet y los voluntarios? Justifique.
+No son directamente comparables sin contexto: el registro 16265 de PhysioNet (98.47 lpm en el segmento analizado) proviene de una base de referencia externa/ambulatoria, mientras que BIOPAC (78.77 lpm) y Vernier (82.27 lpm) corresponden a registros experimentales en voluntarios bajo condiciones y ventanas temporales distintas.
+
 3. ¿Son directamente comparables las amplitudes de R? Justifique.
+No en valores absolutos (~2.77 mV en PhysioNet ECG1, ~0.85 mV en BIOPAC Lead II y ~0.79 mV en Vernier Derivacion II), ya que dependen de la derivacion o canal seleccionado, la posicion de electrodos, la ganancia y la calibracion/escalamiento de cada sistema.
+
 4. ¿Qué diferencias pueden explicarse por la derivación o colocación de electrodos?
+La orientacion del vector de despolarizacion ventricular respecto a cada derivacion o canal (ECG1, Lead II, Derivacion II) modifica la polaridad y amplitud relativa de las ondas, mientras que el contacto piel-electrodo influye en la impedancia y estabilidad basal.
+
 5. ¿Qué diferencias pueden atribuirse a la cadena de adquisición?
+La frecuencia de muestreo (128 Hz en PhysioNet, 200 Hz en Vernier y 500 Hz en BIOPAC), la ganancia/etapa analogica y el acondicionamiento o digitalizacion propios de cada instrumento.
+
 6. Antes de aplicar filtrado digital, ¿qué problema intentaría corregir primero en la adquisición?
+Asegurar buen contacto y ubicacion correcta de los electrodos, sujecion de cables y reposo/estabilidad del sujeto para minimizar artefactos de movimiento y variaciones de linea basal desde el origen.
 
 ## 5. Figuras
 
 Inserte una figura representativa de cada fuente, sin datos identificables.
 
+- PhysioNet (registro 16265, canal ECG1, 128 Hz): segmento de 10 s analizado localmente desde data/physionet/16265 (sin datos identificables).
+- BIOPAC (MP150, ANVARG_ECG, Lead II, 500 Hz): registro anonimizado de 10 s.
+- Vernier (Logger Pro, ANVARGII, Derivacion II, 200 Hz): registro anonimizado de 5 s.
+
 ## 6. Conclusión instrumental
 
 Explique brevemente qué aprendió el equipo sobre adquisición, documentación, calidad y comparación de señales ECG.
+
+El equipo aprendio a verificar metadatos clave (frecuencia de muestreo, unidades, derivacion y filtros), calcular intervalos RR y FC de forma reproducible y comparar senales de distinta procedencia reconociendo sus alcances y limitaciones instrumentales, manteniendo la trazabilidad en Git.
