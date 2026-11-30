@@ -10,11 +10,11 @@
 
 | Parámetro | PhysioNet | BIOPAC | Vernier |
 |---|---|---|---|
-| Registro / sujeto codificado | | | |
-| Montaje / derivación | | | |
-| Frecuencia de muestreo | | | |
-| Unidades | | | |
-| Filtros conocidos | | | |
+| Registro / sujeto codificado | | ANVARG_ECG (MP150) | |
+| Montaje / derivación | | CH1 Lead I, CH2 Lead II, CH3 Chest, CH40-43 | |
+| Frecuencia de muestreo | | 500 Hz (2 ms) | |
+| Unidades | | mV | |
+| Filtros conocidos | | Gain 3, Mode 1, lpn35Hz=0, hp=1 | |
 | Duración analizada | 10 s | 10 s | 10 s |
 
 ## 2. Intervalos R–R
@@ -34,11 +34,11 @@
 | Intervalo | RR (s) | FC (lpm) |
 |---|---:|---:|
 | 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-
+| 1 | 0.800 | 75.00 |
+| 2 | 0.774 | 77.52 |
+| 3 | 0.756 | 79.37 |
+| 4 | 0.748 | 80.21 |
+| 5 | 0.734 | 81.74 |
 ### Vernier
 
 | Intervalo | RR (s) | FC (lpm) |
@@ -53,13 +53,13 @@
 
 | Parámetro | PhysioNet | BIOPAC | Vernier |
 |---|---:|---:|---:|
-| RR promedio (s) | | | |
-| FC promedio (lpm) | | | |
-| Amplitud de R | | | |
-| Estabilidad de línea basal (1–3) | | | |
-| Claridad QRS (1–3) | | | |
-| Ruido de alta frecuencia (1–3) | | | |
-| Artefactos de movimiento (1–3) | | | |
+| RR promedio (s) | | 0.762 | |
+| FC promedio (lpm) | | 78.77 | |
+| Amplitud de R | | ~0.85 mV (Lead II) | |
+| Estabilidad de línea basal (1-3) | | 2 | |
+| Claridad QRS (1-3) | | 3 | |
+| Ruido de alta frecuencia (1-3) | | 2 | |
+| Artefactos de movimiento (1-3) | | 2 | |
 
 ## 4. Discusión
 
