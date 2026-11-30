@@ -15,7 +15,7 @@
 | Frecuencia de muestreo | 128 Hz (~7.81 ms) | 500 Hz (2 ms) | 200 Hz (5 ms) |
 | Unidades | mV | mV | mV |
 | Filtros conocidos | No especificados (NSRDB) | Gain 3, Mode 1, lpn35Hz=0, hp=1 | No especificados (EKG mV) |
-| Duración analizada | 10 s | 10 s | 5 s |
+| Duración analizada | 10 s | 10 s | 5 s (segmento analizado) |
 
 ## 2. Intervalos R–R y frecuencia cardíaca
 
@@ -91,7 +91,7 @@ Figuras representativas de cada fuente (sin datos identificables):
 - **BIOPAC (S01_ECG_BIOPAC, Lead II, 500 Hz, 10 s):**
   ![BIOPAC S01_ECG_BIOPAC](../resultados/fig_s01_ecg_biopac.png)
 
-- **Vernier (S01_ECG_VERNIER, Derivacion II, 200 Hz, 5 s):**
+- **Vernier (S01_ECG_VERNIER, Derivacion II, 200 Hz, segmento de 5 s):**
   ![Vernier S01_ECG_VERNIER](../resultados/fig_s01_ecg_vernier.png)
 
 ## 6. Conclusión instrumental
