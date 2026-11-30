@@ -83,11 +83,16 @@ Asegurar buen contacto y ubicacion correcta de los electrodos, sujecion de cable
 
 ## 5. Figuras
 
-Inserte una figura representativa de cada fuente, sin datos identificables.
+Figuras representativas de cada fuente (sin datos identificables):
 
-- PhysioNet (registro 16265, canal ECG1, 128 Hz): segmento de 10 s analizado localmente desde data/physionet/16265 (sin datos identificables).
-- BIOPAC (MP150, ANVARG_ECG, Lead II, 500 Hz): registro anonimizado de 10 s.
-- Vernier (Logger Pro, ANVARGII, Derivacion II, 200 Hz): registro anonimizado de 5 s.
+- **PhysioNet (16265, ECG1, 128 Hz, 10 s):**
+  ![PhysioNet 16265](../resultados/fig_physionet_16265.png)
+
+- **BIOPAC (ANVARG_ECG, Lead II, 500 Hz, 10 s):**
+  ![BIOPAC ANVARG_ECG](../resultados/fig_biopac_anvarg.png)
+
+- **Vernier (ANVARGII, Derivacion II, 200 Hz, 5 s):**
+  ![Vernier ANVARGII](../resultados/fig_vernier_anvargii.png)
 
 ## 6. Conclusión instrumental
 
